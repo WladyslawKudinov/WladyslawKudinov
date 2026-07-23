@@ -20,6 +20,6 @@ Hello! I'm an AI Product engineer focused on agentic systems, conversational voi
 - Launched an AI assistant at Avito, one of the world's largest classifieds platforms — from concept to market, 20+ specialists team. The assistant is live, selling to thousands of users daily.
 - 1st of 15,000+ in a national AI olympiad — developed ML fraud-detection system for a top-10 bank
 
-**Stack:** all the basic AI Engineer skills (python, backend development) + proficency in AI agents, context supervision, agent transparency, AI guided development, dpec-driven agentic development. 
+**Stack:** all the basic AI Engineer skills (python, backend development) + proficency in AI agents, context supervision, agent transparency, AI guided development, spec-driven agentic development. 
 
 📫 t.me/fatherjones · wladyslawkudinov@gmail.com
